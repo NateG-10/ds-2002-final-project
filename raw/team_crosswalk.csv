@@ -1,0 +1,542 @@
+source,source_name,team_id
+ESPN,Boston College Eagles,103
+ESPN,Boston College,103
+Torvik,Boston College,103
+ESPN,Harvard Crimson,108
+ESPN,Harvard,108
+Torvik,Harvard,108
+ESPN,Northeastern,111
+ESPN,Northeastern Huskies,111
+Torvik,Northeastern,111
+ESPN,Long Island,112358
+ESPN,Long Island University,112358
+ESPN,Long Island University Sharks,112358
+Torvik,LIU,112358
+ESPN,Massachusetts Minutemen,113
+ESPN,UMass,113
+ESPN,Massachusetts,113
+Torvik,Massachusetts,113
+ESPN,Mount St. Mary's,116
+ESPN,Mount St. Mary's Mountaineers,116
+ESPN,Mount St Marys,116
+Torvik,Mount St. Mary's,116
+ESPN,Maryland,120
+ESPN,Maryland Terrapins,120
+Torvik,Maryland,120
+ESPN,Michigan State Spartans,127
+ESPN,Michigan St,127
+ESPN,Michigan State,127
+Torvik,Michigan St.,127
+ESPN,Michigan Wolverines,130
+ESPN,Michigan,130
+Torvik,Michigan,130
+ESPN,Minnesota,135
+ESPN,Minnesota Golden Gophers,135
+Torvik,Minnesota,135
+ESPN,Saint Louis,139
+ESPN,Saint Louis Billikens,139
+Torvik,Saint Louis,139
+ESPN,Missouri,142
+ESPN,Missouri Tigers,142
+Torvik,Missouri,142
+ESPN,Ole Miss Rebels,145
+ESPN,Ole Miss,145
+Torvik,Mississippi,145
+ESPN,Duke Blue Devils,150
+ESPN,Duke,150
+Torvik,Duke,150
+ESPN,NC State,152
+ESPN,NC State Wolfpack,152
+Torvik,N.C. State,152
+ESPN,North Carolina,153
+ESPN,North Carolina Tar Heels,153
+Torvik,North Carolina,153
+ESPN,Wake Forest Demon Deacons,154
+ESPN,Wake Forest,154
+Torvik,Wake Forest,154
+ESPN,North Dakota Fighting Hawks,155
+ESPN,North Dakota,155
+Torvik,North Dakota,155
+ESPN,Creighton Bluejays,156
+ESPN,Creighton,156
+Torvik,Creighton,156
+ESPN,Sacramento State Hornets,16
+ESPN,Sacramento State,16
+ESPN,Sacramento St,16
+Torvik,Sacramento St.,16
+ESPN,New Hampshire Wildcats,160
+ESPN,New Hampshire,160
+Torvik,New Hampshire,160
+ESPN,Rutgers Scarlet Knights,164
+ESPN,Rutgers,164
+Torvik,Rutgers,164
+ESPN,Cornell Big Red,172
+ESPN,Cornell,172
+Torvik,Cornell,172
+ESPN,Syracuse Orange,183
+ESPN,Syracuse,183
+Torvik,Syracuse,183
+ESPN,Ohio State Buckeyes,194
+ESPN,Ohio State,194
+Torvik,Ohio St.,194
+ESPN,Oklahoma State,197
+ESPN,Oklahoma St,197
+ESPN,Oklahoma State Cowboys,197
+Torvik,Oklahoma St.,197
+ESPN,Oral Roberts,198
+ESPN,Oral Roberts Golden Eagles,198
+Torvik,Oral Roberts,198
+ESPN,Auburn,2
+ESPN,Auburn Tigers,2
+Torvik,Auburn,2
+ESPN,Adams State Grizzlies,2001
+ESPN,Adams State,2001
+ESPN,Adams St,2001
+ESPN,Oklahoma,201
+ESPN,Oklahoma Sooners,201
+Torvik,Oklahoma,201
+ESPN,Alabama State,2011
+ESPN,Alabama St,2011
+ESPN,Alabama State Hornets,2011
+Torvik,Alabama St.,2011
+ESPN,Alcorn State Braves,2016
+ESPN,Alcorn State,2016
+ESPN,Alcorn St,2016
+Torvik,Alcorn St.,2016
+ESPN,Ball State,2050
+ESPN,Ball State Cardinals,2050
+Torvik,Ball St.,2050
+ESPN,Bethune,2065
+ESPN,Bethune-Cookman,2065
+ESPN,Bethune-Cookman Wildcats,2065
+Torvik,Bethune Cookman,2065
+ESPN,Bucknell Bison,2083
+ESPN,Bucknell,2083
+Torvik,Bucknell,2083
+ESPN,Buffalo Bulls,2084
+ESPN,Buffalo,2084
+Torvik,Buffalo,2084
+ESPN,Butler Bulldogs,2086
+ESPN,Butler,2086
+Torvik,Butler,2086
+ESPN,Campbell,2097
+ESPN,Campbell Fighting Camels,2097
+Torvik,Campbell,2097
+ESPN,Central Connecticut Blue Devils,2115
+ESPN,C Connecticut,2115
+ESPN,Central Connecticut,2115
+Torvik,Central Connecticut,2115
+ESPN,UCF Knights,2116
+ESPN,UCF,2116
+Torvik,UCF,2116
+ESPN,Central Michigan,2117
+ESPN,Central Michigan Chippewas,2117
+ESPN,C Michigan,2117
+Torvik,Central Michigan,2117
+ESPN,Charleston Southern Buccaneers,2127
+ESPN,Charleston Southern,2127
+ESPN,Charleston So,2127
+Torvik,Charleston Southern,2127
+ESPN,Penn State,213
+ESPN,Penn State Nittany Lions,213
+Torvik,Penn St.,213
+ESPN,Cincinnati,2132
+ESPN,Cincinnati Bearcats,2132
+Torvik,Cincinnati,2132
+ESPN,Colgate Raiders,2142
+ESPN,Colgate,2142
+Torvik,Colgate,2142
+ESPN,Coppin St,2154
+ESPN,Coppin State,2154
+ESPN,Coppin State Eagles,2154
+Torvik,Coppin St.,2154
+ESPN,Dayton Flyers,2168
+ESPN,Dayton,2168
+Torvik,Dayton,2168
+ESPN,Drexel Dragons,2182
+ESPN,Drexel,2182
+Torvik,Drexel,2182
+ESPN,ETSU,2193
+ESPN,East Tennessee State Buccaneers,2193
+ESPN,East Tennessee State,2193
+Torvik,East Tennessee St.,2193
+ESPN,Eastern Illinois,2197
+ESPN,E Illinois,2197
+ESPN,Eastern Illinois Panthers,2197
+Torvik,Eastern Illinois,2197
+ESPN,Eastern Kentucky Colonels,2198
+ESPN,Eastern Kentucky,2198
+ESPN,E Kentucky,2198
+Torvik,Eastern Kentucky,2198
+ESPN,Pittsburgh Panthers,221
+ESPN,Pitt,221
+ESPN,Pittsburgh,221
+Torvik,Pittsburgh,221
+ESPN,Elon Phoenix,2210
+ESPN,Elon,2210
+Torvik,Elon,2210
+ESPN,Villanova,222
+ESPN,Villanova Wildcats,222
+Torvik,Villanova,222
+ESPN,Hampton,2261
+ESPN,Hampton Pirates,2261
+Torvik,Hampton,2261
+ESPN,Clemson Tigers,228
+ESPN,Clemson,228
+Torvik,Clemson,228
+ESPN,Iowa,2294
+ESPN,Iowa Hawkeyes,2294
+Torvik,Iowa,2294
+ESPN,Le Moyne Dolphins,2330
+ESPN,Le Moyne,2330
+Torvik,Le Moyne,2330
+ESPN,UMass Lowell River Hawks,2349
+ESPN,UMass Lowell,2349
+Torvik,UMass Lowell,2349
+ESPN,Memphis Tigers,235
+ESPN,Memphis,235
+Torvik,Memphis,235
+ESPN,Loyola MD,2352
+ESPN,Loyola Maryland,2352
+ESPN,Loyola Maryland Greyhounds,2352
+Torvik,Loyola MD,2352
+ESPN,Chattanooga Mocs,236
+ESPN,Chattanooga,236
+Torvik,Chattanooga,236
+ESPN,Manhattan Jaspers,2363
+ESPN,Manhattan,2363
+Torvik,Manhattan,2363
+ESPN,MD Eastern,2379
+ESPN,Maryland Eastern Shore Hawks,2379
+ESPN,Maryland Eastern Shore,2379
+Torvik,Maryland Eastern Shore,2379
+ESPN,Vanderbilt,238
+ESPN,Vanderbilt Commodores,238
+Torvik,Vanderbilt,238
+ESPN,Mercer,2382
+ESPN,Mercer Bears,2382
+Torvik,Mercer,2382
+ESPN,Mercyhurst,2385
+ESPN,Mercyhurst Lakers,2385
+Torvik,Mercyhurst,2385
+ESPN,Miami Hurricanes,2390
+ESPN,Miami,2390
+Torvik,Miami FL,2390
+ESPN,Stanford,24
+ESPN,Stanford Cardinal,24
+Torvik,Stanford,24
+ESPN,Monmouth Hawks,2405
+ESPN,Monmouth,2405
+Torvik,Monmouth,2405
+ESPN,Morehead State,2413
+ESPN,Morehead State Eagles,2413
+ESPN,Morehead St,2413
+Torvik,Morehead St.,2413
+ESPN,Rice,242
+ESPN,Rice Owls,242
+Torvik,Rice,242
+ESPN,UNC Asheville,2427
+ESPN,UNC Asheville Bulldogs,2427
+Torvik,UNC Asheville,2427
+ESPN,UNC Greensboro,2430
+ESPN,UNC Greensboro Spartans,2430
+Torvik,UNC Greensboro,2430
+ESPN,UNLV,2439
+ESPN,UNLV Rebels,2439
+Torvik,UNLV,2439
+ESPN,New Haven,2441
+ESPN,New Haven Chargers,2441
+Torvik,New Haven,2441
+ESPN,Texas A&M Aggies,245
+ESPN,Texas A&M,245
+Torvik,Texas A&M,245
+ESPN,Norfolk State Spartans,2450
+ESPN,Norfolk St,2450
+ESPN,Norfolk State,2450
+Torvik,Norfolk St.,2450
+ESPN,North Alabama Lions,2453
+ESPN,North Alabama,2453
+Torvik,North Alabama,2453
+ESPN,North Florida,2454
+ESPN,North Florida Ospreys,2454
+Torvik,North Florida,2454
+ESPN,N Colorado,2458
+ESPN,Northern Colorado Bears,2458
+ESPN,Northern Colorado,2458
+Torvik,Northern Colorado,2458
+ESPN,Oakland Golden Grizzlies,2473
+ESPN,Oakland,2473
+Torvik,Oakland,2473
+ESPN,Houston,248
+ESPN,Houston Cougars,248
+Torvik,Houston,248
+ESPN,California Golden Bears,25
+ESPN,California,25
+Torvik,California,25
+ESPN,Portland Pilots,2501
+ESPN,Portland,2501
+Torvik,Portland,2501
+ESPN,Prairie View,2504
+ESPN,Prairie View A&M,2504
+ESPN,Prairie View A&M Panthers,2504
+Torvik,Prairie View A&M,2504
+ESPN,Presbyterian Blue Hose,2506
+ESPN,Presbyterian,2506
+Torvik,Presbyterian,2506
+ESPN,Texas,251
+ESPN,Texas Longhorns,251
+Torvik,Texas,251
+ESPN,Radford Highlanders,2515
+ESPN,Radford,2515
+Torvik,Radford,2515
+ESPN,Rider,2520
+ESPN,Rider Broncs,2520
+Torvik,Rider,2520
+ESPN,Southern Utah,253
+ESPN,Southern Utah Thunderbirds,253
+Torvik,Southern Utah,253
+ESPN,Samford,2535
+ESPN,Samford Bulldogs,2535
+Torvik,Samford,2535
+ESPN,Utah,254
+ESPN,Utah Utes,254
+Torvik,Utah,254
+ESPN,SE Louisiana Lions,2545
+ESPN,SE Louisiana,2545
+Torvik,Southeastern Louisiana,2545
+ESPN,Seton Hall Pirates,2550
+ESPN,Seton Hall,2550
+Torvik,Seton Hall,2550
+ESPN,SIU Edwardsville Cougars,2565
+ESPN,SIU Edwardsville,2565
+ESPN,SIUE,2565
+Torvik,SIU Edwardsville,2565
+ESPN,SMU,2567
+ESPN,SMU Mustangs,2567
+Torvik,SMU,2567
+ESPN,South Carolina State Bulldogs,2569
+ESPN,SC State,2569
+ESPN,South Carolina State,2569
+Torvik,South Carolina St.,2569
+ESPN,Richmond,257
+ESPN,Richmond Spiders,257
+Torvik,Richmond,257
+ESPN,South Carolina,2579
+ESPN,South Carolina Gamecocks,2579
+Torvik,South Carolina,2579
+ESPN,Virginia,258
+ESPN,Virginia Cavaliers,258
+Torvik,Virginia,258
+ESPN,Southern Jaguars,2582
+ESPN,Southern,2582
+Torvik,Southern,2582
+ESPN,Virginia Tech Hokies,259
+ESPN,Virginia Tech,259
+Torvik,Virginia Tech,259
+ESPN,St John's,2599
+ESPN,St. John's,2599
+ESPN,St. John's Red Storm,2599
+Torvik,St. John's,2599
+ESPN,Stephen F. Austin,2617
+ESPN,SF Austin,2617
+ESPN,Stephen F. Austin Lumberjacks,2617
+Torvik,Stephen F. Austin,2617
+ESPN,Tarleton State,2627
+ESPN,Tarleton St,2627
+ESPN,Tarleton State Texans,2627
+Torvik,Tarleton St.,2627
+ESPN,TCU Horned Frogs,2628
+ESPN,TCU,2628
+Torvik,TCU,2628
+ESPN,Tennessee,2633
+ESPN,Tennessee Volunteers,2633
+Torvik,Tennessee,2633
+ESPN,UTSA,2636
+ESPN,UTSA Roadrunners,2636
+Torvik,UTSA,2636
+ESPN,Washington,264
+ESPN,Washington Huskies,264
+Torvik,Washington,264
+ESPN,Texas Tech Red Raiders,2641
+ESPN,Texas Tech,2641
+Torvik,Texas Tech,2641
+ESPN,The Citadel,2643
+ESPN,The Citadel Bulldogs,2643
+Torvik,The Citadel,2643
+ESPN,Washington State,265
+ESPN,Washington State Cougars,265
+ESPN,Washington St,265
+Torvik,Washington St.,265
+ESPN,Troy Trojans,2653
+ESPN,Troy,2653
+Torvik,Troy,2653
+ESPN,VMI Keydets,2678
+ESPN,VMI,2678
+Torvik,VMI,2678
+ESPN,Wagner Seahawks,2681
+ESPN,Wagner,2681
+Torvik,Wagner,2681
+ESPN,Marquette,269
+ESPN,Marquette Golden Eagles,269
+Torvik,Marquette,269
+ESPN,West Florida,2697
+ESPN,West Florida Argonauts,2697
+Torvik,West Florida,2697
+ESPN,UC Riverside,27
+ESPN,UC Riverside Highlanders,27
+Torvik,UC Riverside,27
+ESPN,Western Carolina,2717
+ESPN,Western Carolina Catamounts,2717
+ESPN,W Carolina,2717
+Torvik,Western Carolina,2717
+ESPN,Green Bay,2739
+ESPN,Green Bay Phoenix,2739
+Torvik,Green Bay,2739
+ESPN,Wofford,2747
+ESPN,Wofford Terriers,2747
+Torvik,Wofford,2747
+ESPN,Wyoming Cowboys,2751
+ESPN,Wyoming,2751
+Torvik,Wyoming,2751
+ESPN,Xavier Musketeers,2752
+ESPN,Xavier,2752
+Torvik,Xavier,2752
+ESPN,Marshall,276
+ESPN,Marshall Thundering Herd,276
+Torvik,Marshall,276
+ESPN,West Virginia,277
+ESPN,West Virginia Mountaineers,277
+Torvik,West Virginia,277
+ESPN,Pacific Tigers,279
+ESPN,Pacific,279
+Torvik,Pacific,279
+ESPN,East Texas A&M,2837
+ESPN,East Texas A&M Lions,2837
+Torvik,East Texas A&M,2837
+ESPN,Stonehill Skyhawks,284
+ESPN,Stonehill,284
+Torvik,Stonehill,284
+ESPN,NJIT Highlanders,2885
+ESPN,NJIT,2885
+Torvik,NJIT,2885
+ESPN,GA Southern,290
+ESPN,Georgia Southern Eagles,290
+ESPN,Georgia Southern,290
+Torvik,Georgia Southern,290
+ESPN,Old Dominion Monarchs,295
+ESPN,Old Dominion,295
+Torvik,Old Dominion,295
+ESPN,USC,30
+ESPN,USC Trojans,30
+Torvik,USC,30
+ESPN,UC Irvine,300
+ESPN,UC Irvine Anteaters,300
+Torvik,UC Irvine,300
+ESPN,DePaul,305
+ESPN,DePaul Blue Demons,305
+Torvik,DePaul,305
+ESPN,Utah Tech,3101
+ESPN,Utah Tech Trailblazers,3101
+Torvik,Utah Tech,3101
+ESPN,Lafayette,322
+ESPN,Lafayette Leopards,322
+Torvik,Lafayette,322
+ESPN,Coastal Carolina,324
+ESPN,Coastal Carolina Chanticleers,324
+ESPN,Coastal,324
+Torvik,Coastal Carolina,324
+ESPN,Utah State,328
+ESPN,Utah State Aggies,328
+Torvik,Utah St.,328
+ESPN,E Washington,331
+ESPN,Eastern Washington Eagles,331
+ESPN,Eastern Washington,331
+Torvik,Eastern Washington,331
+ESPN,Alabama Crimson Tide,333
+ESPN,Alabama,333
+Torvik,Alabama,333
+ESPN,Mississippi State,344
+ESPN,Mississippi St,344
+ESPN,Mississippi State Bulldogs,344
+Torvik,Mississippi St.,344
+ESPN,Army,349
+ESPN,Army Black Knights,349
+Torvik,Army,349
+ESPN,Illinois Fighting Illini,356
+ESPN,Illinois,356
+Torvik,Illinois,356
+ESPN,Texas A&M-CC,357
+ESPN,Texas A&M-Corpus Christi Islanders,357
+ESPN,Texas A&M-Corpus Christi,357
+Torvik,Texas A&M Corpus Chris,357
+ESPN,Colorado State,36
+ESPN,Colorado State Rams,36
+ESPN,Colorado St,36
+Torvik,Colorado St.,36
+ESPN,Colorado,38
+ESPN,Colorado Buffaloes,38
+Torvik,Colorado,38
+ESPN,UAlbany Great Danes,399
+ESPN,UAlbany,399
+Torvik,Albany,399
+ESPN,UConn Huskies,41
+ESPN,UConn,41
+Torvik,Connecticut,41
+ESPN,American University Eagles,44
+ESPN,American,44
+ESPN,American University,44
+Torvik,American,44
+ESPN,G Washington,45
+ESPN,George Washington,45
+ESPN,George Washington Revolutionaries,45
+Torvik,George Washington,45
+ESPN,Georgetown Hoyas,46
+ESPN,Georgetown,46
+Torvik,Georgetown,46
+ESPN,Florida A&M Rattlers,50
+ESPN,Florida A&M,50
+Torvik,Florida A&M,50
+ESPN,Florida State Seminoles,52
+ESPN,Florida State,52
+ESPN,Florida St,52
+Torvik,Florida St.,52
+ESPN,Stetson,56
+ESPN,Stetson Hatters,56
+Torvik,Stetson,56
+ESPN,Florida,57
+ESPN,Florida Gators,57
+Torvik,Florida,57
+ESPN,Georgia Tech Yellow Jackets,59
+ESPN,Georgia Tech,59
+Torvik,Georgia Tech,59
+ESPN,South Alabama Jaguars,6
+ESPN,South Alabama,6
+Torvik,South Alabama,6
+ESPN,Georgia,61
+ESPN,Georgia Bulldogs,61
+Torvik,Georgia,61
+ESPN,Northwestern Wildcats,77
+ESPN,Northwestern,77
+Torvik,Northwestern,77
+ESPN,Arkansas Razorbacks,8
+ESPN,Arkansas,8
+Torvik,Arkansas,8
+ESPN,Indiana,84
+ESPN,Indiana Hoosiers,84
+Torvik,Indiana,84
+ESPN,Notre Dame Fighting Irish,87
+ESPN,Notre Dame,87
+Torvik,Notre Dame,87
+ESPN,Murray State,93
+ESPN,Murray St,93
+ESPN,Murray State Racers,93
+Torvik,Murray St.,93
+ESPN,Kentucky,96
+ESPN,Kentucky Wildcats,96
+Torvik,Kentucky,96
+ESPN,Louisville Cardinals,97
+ESPN,Louisville,97
+Torvik,Louisville,97
+ESPN,LSU Tigers,99
+ESPN,LSU,99
+Torvik,LSU,99

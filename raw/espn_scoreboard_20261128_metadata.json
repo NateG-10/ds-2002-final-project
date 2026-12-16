@@ -1,0 +1,6 @@
+{
+  "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=2&dates=20261128&limit=200",
+  "status_code": 200,
+  "pull_date_eastern": "2026-12-15",
+  "body_file": "espn_scoreboard_20261128.json"
+}
