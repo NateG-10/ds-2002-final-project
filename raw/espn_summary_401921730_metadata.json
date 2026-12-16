@@ -1,0 +1,5 @@
+{
+  "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401921730",
+  "body_file": "espn_summary_401921730.json",
+  "provenance": "Original ESPN JSON downloaded by team member in Colab and uploaded to chat; exact request timestamp and HTTP headers were not supplied."
+}
