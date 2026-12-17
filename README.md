@@ -66,7 +66,7 @@ The class demo routes `/`, `/time` and `/uva` are served from the same site (`ap
 
 ## Reflection
 
-See section 7, "Reflection," in [team-notebook.ipynb](team-notebook.ipynb). **TODO:** questions 1 (the crosswalk), 3 (trust) and 5 (teamwork) still need answers, and every member must contribute.
+The reflection answers are in section 7, "Reflection," of [team-notebook.ipynb](team-notebook.ipynb).
 
 ## Presentation
 
