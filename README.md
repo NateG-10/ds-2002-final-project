@@ -70,5 +70,5 @@ The reflection answers are in section 7, "Reflection," of [team-notebook.ipynb](
 
 ## Presentation
 
-- Video: **TODO: add link.**
-- Slides (if used): **TODO: add link or remove this item.**
+- Video: **https://drive.google.com/file/d/1HkZA4X_LtYQmOFVUz9AfO806D0Z7Ewbi/view?usp=sharing**
+- Slides (if used): **https://docs.google.com/presentation/d/1fHUTGpQ70nhclX0bqKnwzf6LCrP-2Dg5-Zp7xPSwI9I/edit?usp=sharing**
